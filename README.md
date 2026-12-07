@@ -126,6 +126,12 @@ Multi-step workflows that chain operations into a business task.
 - [Affinda Upload from URL, Parse, and Confirm](https://apis.io/arazzos/affinda/affinda-upload-from-url-and-validate-workflow/)
 - …and 2 more published on APIs.io
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Affinda Webhooks](https://apis.io/asyncapis/affinda/affinda-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -138,14 +144,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Affinda Agentic Access](https://apis.io/agentic-access/affinda/affinda-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (60)
 
 The data models the API reads and writes.
 
 - [Affinda Annotation](https://apis.io/schemas/affinda/affinda-annotation/)
+- [AnnotationCreate](https://apis.io/schemas/affinda/affinda-annotation-create/)
+- [AnnotationUpdate](https://apis.io/schemas/affinda/affinda-annotation-update/)
+- [AnnotationWithValidationResults](https://apis.io/schemas/affinda/affinda-annotation-with-validation-results/)
+- [ApiUserWithKey](https://apis.io/schemas/affinda/affinda-api-user-with-key/)
+- [BatchAddTagRequest](https://apis.io/schemas/affinda/affinda-batch-add-tag-request/)
+- [BatchDeleteAnnotationsResponse](https://apis.io/schemas/affinda/affinda-batch-delete-annotations-response/)
+- [BatchDeleteValidationResultsRequest](https://apis.io/schemas/affinda/affinda-batch-delete-validation-results-request/)
+- [BatchRemoveTagRequest](https://apis.io/schemas/affinda/affinda-batch-remove-tag-request/)
+- [Collection](https://apis.io/schemas/affinda/affinda-collection/)
+- [CollectionCreate](https://apis.io/schemas/affinda/affinda-collection-create/)
+- [DataField](https://apis.io/schemas/affinda/affinda-data-field/)
+- [DataPoint](https://apis.io/schemas/affinda/affinda-data-point/)
+- [DataPointChoiceReplaceResponse](https://apis.io/schemas/affinda/affinda-data-point-choice-replace-response/)
 - [Affinda Document](https://apis.io/schemas/affinda/affinda-document/)
-- [Affinda Invoice](https://apis.io/schemas/affinda/affinda-invoice/)
-- [Affinda Resume](https://apis.io/schemas/affinda/affinda-resume/)
+- [DocumentEditRequest](https://apis.io/schemas/affinda/affinda-document-edit-request/)
+- [DocumentEditResponse](https://apis.io/schemas/affinda/affinda-document-edit-response/)
+- [DocumentSplitter](https://apis.io/schemas/affinda/affinda-document-splitter/)
+- [DocumentType](https://apis.io/schemas/affinda/affinda-document-type/)
+- [DocumentTypeCreate](https://apis.io/schemas/affinda/affinda-document-type-create/)
+- [DocumentTypeUpdate](https://apis.io/schemas/affinda/affinda-document-type-update/)
+- [Extractor](https://apis.io/schemas/affinda/affinda-extractor/)
+- [ExtractorCreate](https://apis.io/schemas/affinda/affinda-extractor-create/)
+- [ExtractorUpdate](https://apis.io/schemas/affinda/affinda-extractor-update/)
+- [Invitation](https://apis.io/schemas/affinda/affinda-invitation/)
+- …and 35 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -199,11 +227,27 @@ Postman and Open Collection request collections.
 - [Affinda Documents API](https://apis.io/collections/affinda/postman-affinda-documents-api/)
 - …and 9 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (17)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Affinda Add X Hidden To Endpoints Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-add-x-hidden-to-endpoints-api-phrasing-overlay/)
+- [Affinda Annotations Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-annotations-api-phrasing-overlay/)
 - [Affinda Data Sources Api Certification Overlay](https://apis.io/overlays/affinda/affinda-data-sources-api-certification-overlay/)
+- [Affinda Data Sources Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-data-sources-api-phrasing-overlay/)
+- [Affinda Deprecated End Points Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-deprecated-end-points-api-phrasing-overlay/)
+- [Affinda Document Api Extractor Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-document-api-extractor-api-phrasing-overlay/)
+- [Affinda Document Api Splitting Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-document-api-splitting-api-phrasing-overlay/)
+- [Affinda Document Types Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-document-types-api-phrasing-overlay/)
+- [Affinda Documents Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-documents-api-phrasing-overlay/)
+- [Affinda Organization Api Invitation Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-organization-api-invitation-api-phrasing-overlay/)
+- [Affinda Organizations Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-organizations-api-phrasing-overlay/)
+- [Affinda Search Match Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-search-match-api-phrasing-overlay/)
+- [Affinda Tags Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-tags-api-phrasing-overlay/)
+- [Affinda Usage Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-usage-api-phrasing-overlay/)
+- [Affinda Validation Results Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-validation-results-api-phrasing-overlay/)
+- [Affinda Webhooks Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-webhooks-api-phrasing-overlay/)
+- [Affinda Workspaces Api Phrasing Overlay](https://apis.io/overlays/affinda/affinda-workspaces-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -251,24 +295,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://docs.affinda.com/changelog)
 - [Blog](https://www.affinda.com/blog)
 - [Security](https://www.affinda.com/security)
-- [Terms of service](https://www.affinda.com/legal/terms-of-use)
-- [Privacy policy](https://www.affinda.com/legal/privacy-policy)
+- [Privacy policy](https://www.affinda.com/privacy-and-data-protection-policy)
 - [GitHub](https://github.com/affinda)
+- [Status](https://status.affinda.com/)
 
 ## API Evangelist rating
 
-**Kin Score 58.2** — strong · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 54.5** — strong · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
-| Contract quality | 69.2 |
+| Discoverability | 65.0 |
+| Contract quality | 63.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 40.5 |
+| Operational transparency | 42.1 |
 | Developer ergonomics | 79.0 |
-| Access clarity | 57.4 |
+| Access clarity | 48.7 |
 
-**Agent readiness 56.1** — agent-ready (gated down from agent-native)
+**Agent readiness 51.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -278,7 +322,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | unknown |
@@ -293,10 +337,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 18.0** — Insurance
 
